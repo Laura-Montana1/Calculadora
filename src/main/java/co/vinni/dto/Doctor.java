@@ -1,6 +1,16 @@
 package co.vinni.dto;
 
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
 public class Doctor {
-    String nombre;
-    String identificacion;
+    private String nombre;
+    private String identificacion;
+
+    public Doctor() {
+        this.nombre = "";
+        this.identificacion = "";
+    }
 }
